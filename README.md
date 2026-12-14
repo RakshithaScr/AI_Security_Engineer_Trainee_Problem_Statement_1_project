@@ -89,6 +89,8 @@ python csv_import.py
 
 **Note:** Keep the users.csv file in the same folder as csv_import.py while running Task 3. Database files are created automatically when the programs are executed.
 
+## Problem Statement - assignment 2, assignment 3 uploaded as a docx file
+
 ### Learning Outcome
 
 Through this assignment, I learned how to fetch data from REST APIs, process JSON responses, work with CSV files, perform SQLite database operations, calculate averages, and visualize data using Python.
