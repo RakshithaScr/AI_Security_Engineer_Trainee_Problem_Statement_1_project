@@ -49,22 +49,22 @@ This project contains three tasks completed using Python. It covers API data ret
 
 ### Project Structure
 
-problem_statement_1
+problem_statement_1/
 
-problem1
-- main.py
-- view_database.py
-- books.db
+    problem1/
+        main.py
+        view_database.py
+        books.db
 
-problem2
-- student_analysis.py
+    problem2/
+        student_analysis.py
 
-problem3
-- csv_import.py
-- users.csv
-- users.db
+    problem3/
+        csv_import.py
+        users.csv
+        users.db
 
-README.md
+    README.md
 
 ### How to Run
 
